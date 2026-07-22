@@ -41,4 +41,10 @@ for i in range(5):
      "характеристики": characters_stats
     }
     characters.append(character)
-print(characters)
+
+print("all characters")
+for ch in characters:
+    print(ch["имя"], ch["расса"], ch["класс"])
+    for chx,chz in ch["характеристики"].items():
+        print(f'{chx}:{chz}')
+    print("\n")
